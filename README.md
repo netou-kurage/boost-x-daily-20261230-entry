@@ -1,5 +1,11 @@
 # Boosting make.fun's newest posts on X
 
+[![make.fun · boost-x-daily-20261230-2000](https://make.fun/badge/boost-x-daily-20261230-2000.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261230-2000/netou-kurage/boost-x-daily-20261230-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261230-2000/netou-kurage/boost-x-daily-20261230-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261230-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261230-2000)
+
+[boost-x-daily-20261230-2000](https://make.fun/bounty/boost-x-daily-20261230-2000)
+
 An entry for the make.fun boost-x-daily round that opened on
 2026-12-30 and closes on 2027-01-01 at 05:00 JST.
 
